@@ -1,5 +1,5 @@
 📊 Projeto — Análise e Tratamento de Dados de Churn (Telecom)
-📌 Descrição do Projeto
+#📌 Descrição do Projeto
 
 Este projeto tem como objetivo realizar o processamento, limpeza e padronização de uma base de dados de clientes de telecomunicações, preparando os dados para futuras análises e modelos de Machine Learning voltados para previsão de churn (cancelamento de clientes).
 
